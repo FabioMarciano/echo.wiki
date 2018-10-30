@@ -6,7 +6,7 @@ With it is you can dispatch messages through your C/C++ code or to external file
 
 This document covers:
 
-* How to build the **Echo** library
+* How to [build](https://github.com/FabioMarciano/echo/wiki/How-to-build-Echo) the **Echo** library
 * How to use the **Echo** library
 ___
 # Who was Echo?
