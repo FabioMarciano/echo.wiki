@@ -27,7 +27,7 @@ The command above creates the *bin* folder containing the following files:
 The __major__, __minor__ and __patch__ values are stored in the **version** file, located at project's root with the following format: **major**.**minor**.**patch**.
 
 Learn more about the **Echo**'s version model at [Semantic Versioning](https://semver.org/).
-
+___
 # Echo's binary files
 
 After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic (**libecho.so.1** and **libecho.so.1.0.0**) links located inside the new-created *bin* directory.
