@@ -27,3 +27,17 @@ The command above creates the *bin* folder containing the following files:
 The __major__, __minor__ and __patch__ values are stored in the **version** file, located at project's root with the following format: **major**.**minor**.**patch**.
 
 Learn more about the **Echo**'s version model at [Semantic Versioning](https://semver.org/).
+___
+# Echo's binary files
+
+After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic (**libecho.so.1** and **libecho.so.1.0.0**) links located inside the new-created *bin* directory.
+
+These are the **Echo**'s library shared and static files and the symbolic links related with then.
+
+In order to use the library's files, you will need to link  then to your C/C++ application by the compile command line or through your IDE.
+
+You may choose between the static or shared library to compile your program.
+
+Static libraries \(**.a**\) will be included on main program by the linker as if where make part of it. However the shared files \(**.so**\) will not be included on main program and could be used by many sources on the same system.
+
+Both static and shared libraries have your advantages and disadvantages, you are free to choose what you want.
