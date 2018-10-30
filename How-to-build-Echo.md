@@ -1,6 +1,6 @@
 Currently you can only to build, install and use **Echo** library on Linux environments.
 
-## Linux
+# Linux
 
 To build **Echo**, you must type the `make` command at the project's folder as a follow:
 
