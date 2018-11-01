@@ -2,6 +2,8 @@ Currently you can only to build, install and use **Echo** library on Linux envir
 
 # Linux
 
+> This wiki will use the *GNU Compiler Collection* (**GCC**) to build the library binaries.
+
 To build **Echo**, you must type the `make` command at the project's folder as a follow:
 
 1. Go to the **Echo** library's folder:
@@ -41,3 +43,8 @@ You may choose between the static or shared library to compile your program.
 Static libraries \(**.a**\) will be included on main program by the linker as if where make part of it. However the shared files \(**.so**\) will not be included on main program and could be used by many sources on the same system.
 
 Both static and shared libraries have your advantages and disadvantages, you are free to choose what you want.
+
+# References
+
+  * [The GNU Compiler Collection (GCC)](https://www.gnu.org/software/gcc/)
+  * [Semantic Versioning](https://semver.org/)
