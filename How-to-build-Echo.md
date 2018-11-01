@@ -32,7 +32,7 @@ You can learn more about the version model used by **Echo**'s library at [Semant
 ___
 # Echo's binary files
 
-After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic (**libecho.so.1** and **libecho.so.1.0.0**) links located inside the new-created *bin* directory.
+After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic (**libecho.so.x** and **libecho.so.x.y.z**) links located inside the new-created *bin* directory.
 
 These are the **Echo**'s library shared and static files and the symbolic links related with then.
 
