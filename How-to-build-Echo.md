@@ -42,4 +42,4 @@ You may choose between the **static** or **shared** library to compile your prog
 
 Static libraries \(**.a**\) will be included on main program by the linker as if where make part of it. However the shared files \(**.so**\) will not be included on main program and could be used by many sources on the same system.
 
-Both **static** and **shared** libraries have your advantages and disadvantages, you are free to choose what you want.
+Both, **static** and **shared** libraries, brings advantages and disadvantages, you are free to choose which you prefer.
