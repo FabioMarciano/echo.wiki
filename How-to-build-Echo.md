@@ -26,7 +26,7 @@ The command above creates the *bin* folder containing the following files:
   * y = minor
   * z = patch
 
-The **major**, **minor** and **patch** values are stored in the **version** file, located at project's root with the following format: **x**.**y**.**z**, respectively.
+The **major**, **minor** and **patch** values are stored in the **version** file, located at project's root with the following format: **x**.**y**.**z**.
 
 You can learn more about the version model used by **Echo**'s library at [Semantic Versioning](https://semver.org/).
 ___
