@@ -32,14 +32,14 @@ You can learn more about the version model used by **Echo**'s library at [Semant
 ___
 # Echo's binary files
 
-After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic (**libecho.so.x** and **libecho.so.x.y.z**) links located inside the new-created *bin* directory.
+After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic links (**libecho.so.x** and **libecho.so.x.y.z**) located inside the new-created *bin* directory.
 
-These are the **Echo**'s library shared and static files and the symbolic links related with then.
+These are the **Echo**'s library **shared** and **static** files and the symbolic links related with then.
 
 In order to use the library's files, you will need to link  then to your C/C++ application by the compile command line or through your IDE.
 
-You may choose between the static or shared library to compile your program.
+You may choose between the **static** or **shared** library to compile your program.
 
 Static libraries \(**.a**\) will be included on main program by the linker as if where make part of it. However the shared files \(**.so**\) will not be included on main program and could be used by many sources on the same system.
 
-Both static and shared libraries have your advantages and disadvantages, you are free to choose what you want.
+Both **static** and **shared** libraries have your advantages and disadvantages, you are free to choose what you want.
