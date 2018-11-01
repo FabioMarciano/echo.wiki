@@ -1,4 +1,4 @@
-Currently you can only to build, install and use **Echo** library on Linux environments.
+Currently, you can only to build, install and use **Echo** library on Linux environments.
 
 # Linux
 
