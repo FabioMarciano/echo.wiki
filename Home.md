@@ -17,6 +17,4 @@ In greek mythology, **Echo** was the mountain nymph who tried to protect Zeus (J
 
 Hera decides to punish **Echo** removing of her the ability of speak by herself. From the moment on, she could only be able to repeat the last words that been spoken to her by other person.
 
-# References
-
 The tragic **Echo**'s tale is described by the Italian poet Ovid, at [Metamorphoses](https://en.wikipedia.org/wiki/Metamorphoses), book III.
