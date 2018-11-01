@@ -17,18 +17,18 @@ $ make
 The command above creates the *bin* folder containing the following files:
 
   * A static library named **libecho.a**
-  * A shared library named **libecho.so.1.0.0** <sup>1</sup>
-  * A symbolic link named **libecho.so.1** <sup>1</sup> pointing to **libecho.so.1.0.0** <sup>1</sup>
-  * A symbolic link named **libecho.so** pointing to **libecho.so.1** <sup>1</sup>
+  * A shared library named **libecho.so.x.y.z** <sup>1</sup>
+  * A symbolic link named **libecho.so.x** <sup>1</sup> pointing to **libecho.so.x.y.z** <sup>1</sup>
+  * A symbolic link named **libecho.so** pointing to **libecho.so.x** <sup>1</sup>
 
 (1) Consider the following version values:
-  * major = 1
-  * minor = 0
-  * patch = 0
+  * x = major
+  * y = minor
+  * z = patch
 
-The __major__, __minor__ and __patch__ values are stored in the **version** file, located at project's root with the following format: **major**.**minor**.**patch**.
+The **major**, **minor** and **patch** values are stored in the **version** file, located at project's root with the following format: **x**.**y**.**z**, respectively.
 
-Learn more about the **Echo**'s version model at [Semantic Versioning](https://semver.org/).
+You can learn more about the version model used by **Echo**'s library at [Semantic Versioning](https://semver.org/).
 ___
 # Echo's binary files
 
