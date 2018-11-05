@@ -2,7 +2,7 @@ Currently, you can only to build, install and use **Echo** library on Linux envi
 
 # Linux
 
-> This wiki will use the *GNU Compiler Collection* (**GCC**) to build the library binaries and to compile the examples.
+> This wiki will use the *GNU Compiler Collection* (**GCC**) to build the library's binaries and to compile the examples.
 
 In oder to build **Echo**, you must use the `make` command as a follow:
 
