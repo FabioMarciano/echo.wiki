@@ -2,9 +2,9 @@ Currently, you can only to build, install and use **Echo** library on Linux envi
 
 # Linux
 
-> This wiki will use the *GNU Compiler Collection* (**GCC**) to build the library binaries.
+> This wiki will use the *GNU Compiler Collection* (**GCC**) to build the library binaries and to compile the examples.
 
-To build **Echo**, you must type the `make` command at the project's folder as a follow:
+In oder to build **Echo**, you must use the `make` command as a follow:
 
 1. Go to the **Echo** library's folder:
 ``` shell
@@ -30,13 +30,13 @@ The **major**, **minor** and **patch** values are stored in the **version** file
 
 You can learn more about the version model used by **Echo**'s library at [Semantic Versioning](https://semver.org/).
 ___
-# Echo's binary files
+# About Echo's binary files
 
 After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic links (**libecho.so.x** and **libecho.so.x.y.z**) located inside the new-created *bin* directory.
 
-These are the **Echo**'s library **shared** and **static** files and the symbolic links related with then.
+These are the **Echo**'s library **shared** and **static** files and the symbolic links related with them.
 
-In order to use the library's files, you will need to link  then to your C/C++ application by the compile command line or through your IDE.
+In order to use the library's files, you will need to link them to your C/C++ application by the compile command line or through your IDE.
 
 You may choose between the **static** or **shared** library to compile your program.
 
