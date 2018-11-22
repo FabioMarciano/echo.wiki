@@ -15,7 +15,7 @@ You only need to copy (or reference) the library's header and source code file t
 
 ### Example:
 
-Copy the header file (**echo.h**) from the **Echo**'s *include* folder and the source code file (**echo.c**) from the **Echo**'s src folder to your project's folder in order to use then on your code.
+Copy the header file (**echo.h**) from the **Echo**'s *include* folder and the source code file (**echo.c**) from the **Echo**'s *src* folder to your project's folder in order to use then on your code.
 
 Then, include it in your program source code:
 
