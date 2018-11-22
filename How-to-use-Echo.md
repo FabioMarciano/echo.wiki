@@ -67,7 +67,7 @@ ___
 
 To use the **Echo**'s functions this way, it's necessary to execute the build process.
 
-After the end of the process you will be able to link the static library into your projects only includind it on the compile command-line as a follow:
+After the end of the build process, you'll be able to link the static library on your projects only including it on the compile command-line as a follow:
 
 ``` shell
 $ gcc -I./ -o main main.c libecho.a
