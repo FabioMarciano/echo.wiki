@@ -28,13 +28,13 @@ The command above creates the *bin* folder containing the following files:
 
 The **major**, **minor** and **patch** values are stored in the **version** file, located at project's root with the following format: **x**.**y**.**z**.
 
-You can learn more about the version model used by **Echo**'s library at [Semantic Versioning](https://semver.org/).
+You can learn more about the version model used by **Echo** library at [Semantic Versioning](https://semver.org/).
 ___
 # About Echo's binary files
 
 After executing the `make` command to build the library's binary files, you will note there are two files (**libecho.so** and **libecho.a**) and two symbolic links (**libecho.so.x** and **libecho.so.x.y.z**) located inside the new-created *bin* directory.
 
-These are the **Echo**'s library **shared** and **static** files and the symbolic links related with them.
+These are the **Echo**'s **shared** and **static** files and the symbolic links related with them.
 
 In order to use the library's files, you will need to link them to your C/C++ application by the compile command line or through your IDE.
 
