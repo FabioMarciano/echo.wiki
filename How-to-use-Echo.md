@@ -2,7 +2,7 @@ Currently, you can only to build, install and use **Echo** library on Linux envi
 
 # Linux
 
-There are many forms of how to use the **Echo**'s library. In this document we will only cover the following forms:
+There are many forms of how to use the **Echo** library. In this document we will only cover the following forms:
 
 1. Including the library's source code on your project
 2. Linking the compiled static library to your program
